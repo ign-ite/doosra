@@ -1,4 +1,4 @@
-# T20 Oracle
+# Doosra
 
 Predict the winner of a T20 cricket match before the first ball, using only what is known at the toss: the two teams, venue, toss result, competition and each side's history up to that point. Trained on 12,559 historical matches from [Cricsheet](https://cricsheet.org/).
 
@@ -65,8 +65,8 @@ Known limitations:
 ## Run it
 
 ```bash
-git clone https://github.com/ign-ite/t20-oracle.git
-cd t20-oracle
+git clone https://github.com/ign-ite/doosra.git
+cd doosra
 ```
 
 **Dependencies.** `backend/req.txt` is a full environment freeze from a Windows machine (it pins `pywin32` and is UTF-16 encoded), so it will not install as-is on macOS or Linux. The packages the code actually imports are `pandas`, `numpy`, `scikit-learn`, `xgboost`, `joblib`, `fastapi`, `uvicorn` and `pydantic`, plus Jupyter for the notebook. `req.txt` has the versions used (for example `scikit-learn==1.7.1`, `xgboost==3.0.4`).
