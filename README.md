@@ -1,4 +1,4 @@
-# T20 Oracle
+# Doosra
 
 Predict the winner of a T20 cricket match with machine learning, trained on 12,000+ historical games.
 
